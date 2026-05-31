@@ -1,0 +1,106 @@
+:root {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #eaf2ff;
+    background: radial-gradient(circle at top right, #1a3559 0%, #0d1726 45%, #070b12 100%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+.page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1rem 3rem;
+}
+
+.hero {
+    padding: 1.25rem;
+    border: 1px solid #35506f;
+    border-radius: 14px;
+    background: rgba(13, 23, 38, 0.8);
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.card {
+    padding: 1.25rem;
+    border: 1px solid #35506f;
+    border-radius: 14px;
+    background: rgba(13, 23, 38, 0.82);
+    margin-bottom: 1rem;
+}
+
+.grid {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.grid.two {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+input {
+    width: 100%;
+    padding: 0.65rem 0.7rem;
+    border-radius: 10px;
+    border: 1px solid #48688c;
+    color: #eaf2ff;
+    background: #12243a;
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 0.65rem 0.7rem;
+    border-radius: 10px;
+    border: 1px solid #48688c;
+    color: #eaf2ff;
+    background: #12243a;
+    resize: vertical;
+}
+
+button {
+    margin-top: 0.4rem;
+    padding: 0.62rem 0.9rem;
+    border-radius: 10px;
+    border: 1px solid #5f87b6;
+    color: #eaf2ff;
+    background: #1c395b;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #25507d;
+}
+
+.actions {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.status {
+    color: #84d3b1;
+}
+
+.mono,
+pre {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    overflow-wrap: anywhere;
+}
+
+pre {
+    padding: 0.75rem;
+    border-radius: 10px;
+    background: #081423;
+    border: 1px solid #35506f;
+}
